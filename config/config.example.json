@@ -1,0 +1,21 @@
+{
+  "mode": {
+    "kr_live": false,
+    "regime_profile": "defensive"
+  },
+  "risk": {
+    "max_leverage": 1.0,
+    "position_risk_pct": 0.02,
+    "daily_loss_limit_pct": -0.03,
+    "max_drawdown_limit_pct": -0.08
+  },
+  "execution": {
+    "prefer_limit": true,
+    "max_spread_pct": 0.2,
+    "max_slippage_pct": 0.15
+  },
+  "gate": {
+    "allow_event_entries": false,
+    "require_confirmations": true
+  }
+}
